@@ -300,6 +300,7 @@ done;
 %changelog
 * Wed Sep 09 2026 Roman Prilipskii <rprilipskii@cloudlinux.com> - 0.20.0-13.cloudlinux
 - CLOS-7025: Improve CageFS handling after the upgrade
+- Stop reporting a failure to restore the MySQL Governor configuration files for files the system never had, such as /etc/container/dbuser-map where no database user is mapped: only the files present before the upgrade are backed up
 
 * Wed Sep 02 2026 Roman Prilipskii <rprilipskii@cloudlinux.com> - 0.20.0-12.cloudlinux
 - CLOS-6911: Remove SysV runlevel links left over from the old system where the new one provides a real systemd service, which otherwise started the service outside its own unit - MariaDB was affected on servers using CloudLinux MySQL
